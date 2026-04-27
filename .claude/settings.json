@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/user/AppData/Roaming/Code/logs//**)",
+      "Read(//c/Users/user/.claude/plugins//**)",
+      "Read(//c/Users/user/.claude//**)",
+      "Read(//c/Users/user/**)",
+      "Bash(xargs ls *)",
+      "PowerShell(Rename-Item \"C:\\\\Users\\\\user\\\\Desktop\\\\Web Design\\\\Hentina\\\\hero-bg.jpg.jpg\" \"hero-bg.jpg\")"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\user\\.claude\\plugins"
+    ]
+  }
+}
