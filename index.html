@@ -1,406 +1,329 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hentina Limited – Freight Forwarding & Logistics</title>
+  <meta name="description" content="Hentina Limited â€“ Ghana's trusted freight forwarding, ship agency, and maritime logistics company. Licensed at Tema Port, Takoradi Port & Kotoka Airport." />
+  <title>Hentina Limited â€“ Freight Forwarding & Maritime Services | Accra, Ghana</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ============ NAV ============ -->
+  <!-- NAV -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#" class="nav__logo">
+      <a href="index.html" class="nav__logo">
         <img src="Logo.png" alt="Hentina Limited" class="nav__logo-img" />
         <span class="nav__logo-text">Hentina <em>Limited</em></span>
       </a>
       <nav class="nav__links" id="navLinks">
-        <a href="#services">Services</a>
-        <a href="#why-us">Why Us</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <a href="#contact" class="btn btn--nav">Get a Quote</a>
-      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <div class="nav__socials">
+        <a href="https://www.facebook.com/hentinalimited" class="nav__social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/hentinalimited" class="nav__social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@hentinalimited" class="nav__social-icon" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <a href="contact.html" class="btn btn--nav">Get a Quote</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- ============ HERO ============ -->
+  <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero__bg-overlay"></div>
-    <div class="hero__particles" id="particles"></div>
+    <div class="hero__bg"></div>
     <div class="container hero__content">
-      <span class="hero__badge">Ghana's Trusted Freight Partner</span>
+      <span class="hero__badge"><i class="fas fa-anchor"></i> Ghana's Trusted Logistics Partner</span>
       <h1 class="hero__title">
-        Reliable Freight<br />Forwarding You<br />
-        <span class="hero__title--accent">Can Trust</span>
+        Your Trusted Partner in<br />Global Logistics &amp;
+        <span>Maritime Services</span>
       </h1>
-      <p class="hero__sub">Fast, secure, and efficient logistics solutions tailored to your business. From origin to destination — seamlessly.</p>
+      <p class="hero__sub">Delivering seamless, reliable, and efficient logistics solutions across Ghana and beyond â€” by land, sea, and air.</p>
       <div class="hero__cta">
-        <a href="#contact" class="btn btn--primary">Get a Quote</a>
-        <a href="#how-it-works" class="btn btn--ghost">Track Shipment</a>
+        <a href="contact.html" class="btn btn--primary">Request a Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--outline">Contact Us</a>
       </div>
       <div class="hero__stats">
-        <div class="hero__stat"><strong>500+</strong><span>Shipments Handled</span></div>
+        <div class="hero__stat">
+          <strong>2008</strong>
+          <span>Established</span>
+        </div>
         <div class="hero__stat-divider"></div>
-        <div class="hero__stat"><strong>100%</strong><span>Client Satisfaction</span></div>
+        <div class="hero__stat">
+          <strong>3</strong>
+          <span>Ports Licensed</span>
+        </div>
         <div class="hero__stat-divider"></div>
-        <div class="hero__stat"><strong>24/7</strong><span>Support Available</span></div>
+        <div class="hero__stat">
+          <strong>5+</strong>
+          <span>Core Services</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <strong>24/7</strong>
+          <span>Support</span>
+        </div>
       </div>
-    </div>
-    <div class="hero__scroll-hint">
-      <span>Scroll</span>
-      <div class="hero__scroll-line"></div>
     </div>
   </section>
 
-  <!-- ============ MARQUEE TICKER ============ -->
+  <!-- TICKER -->
   <div class="ticker">
     <div class="ticker__track">
-      <span>Freight Forwarding</span><span class="ticker__dot">◆</span>
-      <span>Clearing &amp; Forwarding</span><span class="ticker__dot">◆</span>
-      <span>Import &amp; Export</span><span class="ticker__dot">◆</span>
-      <span>Cargo Handling</span><span class="ticker__dot">◆</span>
-      <span>Door-to-Door Delivery</span><span class="ticker__dot">◆</span>
-      <span>Air Freight</span><span class="ticker__dot">◆</span>
-      <span>Sea Freight</span><span class="ticker__dot">◆</span>
-      <span>Road Transport</span><span class="ticker__dot">◆</span>
-      <span>Customs Brokerage</span><span class="ticker__dot">◆</span>
-      <!-- duplicate for seamless loop -->
-      <span>Freight Forwarding</span><span class="ticker__dot">◆</span>
-      <span>Clearing &amp; Forwarding</span><span class="ticker__dot">◆</span>
-      <span>Import &amp; Export</span><span class="ticker__dot">◆</span>
-      <span>Cargo Handling</span><span class="ticker__dot">◆</span>
-      <span>Door-to-Door Delivery</span><span class="ticker__dot">◆</span>
-      <span>Air Freight</span><span class="ticker__dot">◆</span>
-      <span>Sea Freight</span><span class="ticker__dot">◆</span>
-      <span>Road Transport</span><span class="ticker__dot">◆</span>
-      <span>Customs Brokerage</span><span class="ticker__dot">◆</span>
+      <span>Clearing &amp; Forwarding</span><span class="ticker__dot">â—†</span>
+      <span>Ship Agency</span><span class="ticker__dot">â—†</span>
+      <span>Crew Manning</span><span class="ticker__dot">â—†</span>
+      <span>Haulage &amp; Transportation</span><span class="ticker__dot">â—†</span>
+      <span>Cocoa Logistics</span><span class="ticker__dot">â—†</span>
+      <span>Fumigation &amp; Pest Control</span><span class="ticker__dot">â—†</span>
+      <span>Warehousing</span><span class="ticker__dot">â—†</span>
+      <span>Offshore Support</span><span class="ticker__dot">â—†</span>
+      <span>Customs Brokerage</span><span class="ticker__dot">â—†</span>
+      <span>Clearing &amp; Forwarding</span><span class="ticker__dot">â—†</span>
+      <span>Ship Agency</span><span class="ticker__dot">â—†</span>
+      <span>Crew Manning</span><span class="ticker__dot">â—†</span>
+      <span>Haulage &amp; Transportation</span><span class="ticker__dot">â—†</span>
+      <span>Cocoa Logistics</span><span class="ticker__dot">â—†</span>
+      <span>Fumigation &amp; Pest Control</span><span class="ticker__dot">â—†</span>
+      <span>Warehousing</span><span class="ticker__dot">â—†</span>
+      <span>Offshore Support</span><span class="ticker__dot">â—†</span>
+      <span>Customs Brokerage</span><span class="ticker__dot">â—†</span>
     </div>
   </div>
 
-  <!-- ============ ABOUT ============ -->
-  <section class="about section" id="about">
-    <div class="container about__grid">
-      <div class="about__visual">
-        <div class="about__img-wrap">
-          <img src="474887926_122182123376272405_2383130755865134636_n.jpg" alt="Hentina freight operations" class="about__img" />
-          <div class="about__img-badge">
-            <strong>Est.</strong>
-            <span>Ghana</span>
-          </div>
-        </div>
-        <div class="about__accent-box">
-          <p>"We treat every shipment with priority — because your business depends on it."</p>
+  <!-- ABOUT SUMMARY -->
+  <section class="about-sum section" id="about">
+    <div class="container about-sum__grid">
+      <div class="about-sum__img-wrap reveal-left">
+        <img src="474887926_122182123376272405_2383130755865134636_n.jpg" alt="Hentina Limited freight operations" class="about-sum__img" />
+        <div class="about-sum__badge">
+          <strong>Est. 2008</strong>
+          <span>Accra, Ghana</span>
         </div>
       </div>
-      <div class="about__text">
+      <div class="about-sum__text reveal-right">
         <span class="section__label">Who We Are</span>
-        <h2 class="section__title">Your Trusted Logistics Partner in Ghana</h2>
-        <p>Hentina Limited is a premier freight forwarding company based in Ogbodjo, Accra. With deep expertise in logistics and supply chain management, we deliver reliable, efficient solutions for individuals and businesses across Ghana and beyond.</p>
-        <ul class="about__pillars">
-          <li><span class="about__check">✓</span> Speed and reliability in every shipment</li>
-          <li><span class="about__check">✓</span> Excellent customer service, always</li>
-          <li><span class="about__check">✓</span> Professional handling of all goods</li>
-          <li><span class="about__check">✓</span> Commitment to timely delivery</li>
+        <h2 class="section__title">Ghana's Integrated Logistics &amp; Maritime Company</h2>
+        <p>Hentina Limited is a registered Ghanaian logistics and maritime company operating since 2008. We are licensed to operate at <strong>Tema Port</strong>, <strong>Takoradi Port</strong>, and <strong>Kotoka International Airport</strong> â€” covering every major entry and exit point in Ghana.</p>
+        <p>We provide integrated logistics solutions including freight forwarding, ship agency, customs clearance, haulage, warehousing, and offshore support for clients across sectors including oil &amp; gas, cocoa, construction, and more.</p>
+        <ul class="about-sum__pillars">
+          <li><span class="check-icon"><i class="fas fa-check"></i></span> Licensed at all Ghana entry/exit points</li>
+          <li><span class="check-icon"><i class="fas fa-check"></i></span> Member of ACHAG â€” Association of Customs House Agents Ghana</li>
+          <li><span class="check-icon"><i class="fas fa-check"></i></span> End-to-end logistics across land, sea, and air</li>
+          <li><span class="check-icon"><i class="fas fa-check"></i></span> Petroleum Commission, GPHA &amp; EPA certified</li>
+          <li><span class="check-icon"><i class="fas fa-check"></i></span> Trusted by corporate and international clients</li>
         </ul>
-        <div class="about__mission-vision">
-          <div>
-            <h4>Our Mission</h4>
-            <p>Efficient, reliable, and cost-effective freight forwarding services tailored to our clients.</p>
-          </div>
-          <div>
-            <h4>Our Vision</h4>
-            <p>To become one of Ghana's leading logistics companies, known for excellence and trust.</p>
-          </div>
+        <div class="about-sum__certs">
+          <span class="cert-badge"><i class="fas fa-certificate"></i> ACHAG Member</span>
+          <span class="cert-badge"><i class="fas fa-shield-alt"></i> Petroleum Commission</span>
+          <span class="cert-badge"><i class="fas fa-ship"></i> Ship Agency</span>
+          <span class="cert-badge"><i class="fas fa-leaf"></i> EPA Permit</span>
+          <span class="cert-badge"><i class="fas fa-anchor"></i> GPHA Certified</span>
         </div>
+        <br />
+        <a href="about.html" class="btn btn--outline-brown">Learn More About Us <i class="fas fa-arrow-right"></i></a>
       </div>
     </div>
   </section>
 
-  <!-- ============ SERVICES ============ -->
-  <section class="services section section--dark" id="services">
+  <!-- SERVICES OVERVIEW -->
+  <section class="services-ov section section--grey" id="services">
     <div class="container">
       <div class="section__header">
-        <span class="section__label section__label--light">What We Do</span>
-        <h2 class="section__title section__title--light">Comprehensive Freight &amp; Logistics Services</h2>
-        <p class="section__sub section__sub--light">From documentation to delivery — we handle every step of your supply chain.</p>
+        <span class="section__label">What We Do</span>
+        <h2 class="section__title">Comprehensive Logistics &amp; Maritime Services</h2>
+        <p class="section__sub">From port clearance to offshore support â€” we handle every step of your supply chain with precision and expertise.</p>
       </div>
-      <div class="services__grid">
-        <div class="service-card">
-          <div class="service-card__icon">✈</div>
-          <h3>Air Freight</h3>
-          <p>Fast and reliable shipping for time-sensitive and urgent cargo worldwide.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-card__icon">🚢</div>
-          <h3>Sea Freight</h3>
-          <p>Cost-effective ocean freight solutions for large-volume international shipments.</p>
-        </div>
-        <div class="service-card service-card--featured">
-          <div class="service-card__icon">📦</div>
-          <h3>Freight Forwarding</h3>
-          <p>International and local shipments handled with precision — cargo arrives safely, every time.</p>
-          <span class="service-card__badge">Core Service</span>
-        </div>
-        <div class="service-card">
-          <div class="service-card__icon">📋</div>
+      <div class="services-ov__grid">
+        <div class="svc-card reveal">
+          <div class="svc-card__icon"><i class="fas fa-file-invoice"></i></div>
           <h3>Clearing &amp; Forwarding</h3>
-          <p>We simplify customs processes — all documentation and clearance handled efficiently.</p>
+          <p>Full customs documentation, import/export clearance, vehicle import, diplomatic &amp; container clearance at all Ghana ports.</p>
+          <a href="services.html#clearing" class="svc-card__link">Learn More <i class="fas fa-chevron-right"></i></a>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">🌍</div>
-          <h3>Import &amp; Export</h3>
-          <p>Whether importing into Ghana or exporting internationally, we manage the entire process.</p>
+        <div class="svc-card reveal">
+          <div class="svc-card__icon"><i class="fas fa-ship"></i></div>
+          <h3>Ship Agency &amp; Crew Manning</h3>
+          <p>Port clearance, berthing, crew recruitment &amp; management, vessel husbandry, bunkering, chandelling, and offshore support.</p>
+          <a href="services.html#ship-agency" class="svc-card__link">Learn More <i class="fas fa-chevron-right"></i></a>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">🚚</div>
-          <h3>Road Transport</h3>
-          <p>Efficient inland delivery across Ghana and beyond, on schedule.</p>
+        <div class="svc-card reveal">
+          <div class="svc-card__icon"><i class="fas fa-truck"></i></div>
+          <h3>Logistics &amp; Transportation</h3>
+          <p>Haulage across Ghana and West Africa, warehousing &amp; inventory management, supply chain, distribution, and shipment tracking.</p>
+          <a href="services.html#logistics" class="svc-card__link">Learn More <i class="fas fa-chevron-right"></i></a>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">🏠</div>
-          <h3>Door-to-Door Delivery</h3>
-          <p>End-to-end logistics — from pickup at origin to final delivery at your doorstep.</p>
+        <div class="svc-card reveal">
+          <div class="svc-card__icon"><i class="fas fa-seedling"></i></div>
+          <h3>Cocoa Logistics</h3>
+          <p>Specialist cocoa container dressing, haulage, and export compliance for Ghana's cocoa industry supply chain.</p>
+          <a href="services.html#cocoa" class="svc-card__link">Learn More <i class="fas fa-chevron-right"></i></a>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">📜</div>
-          <h3>Customs Brokerage</h3>
-          <p>Full compliance and documentation support to keep your shipments moving without delays.</p>
+        <div class="svc-card reveal">
+          <div class="svc-card__icon"><i class="fas fa-bug-slash"></i></div>
+          <h3>Fumigation &amp; Pest Control</h3>
+          <p>Residential and commercial pest control, warehouse &amp; container fumigation, termite and vector control services.</p>
+          <a href="services.html#fumigation" class="svc-card__link">Learn More <i class="fas fa-chevron-right"></i></a>
         </div>
+        <div class="svc-card reveal">
+          <div class="svc-card__icon"><i class="fas fa-oil-well"></i></div>
+          <h3>Offshore &amp; Oil &amp; Gas Support</h3>
+          <p>Dedicated logistics support for oil &amp; gas operators â€” ship spares delivery, offshore supply, and specialized cargo handling.</p>
+          <a href="services.html#logistics" class="svc-card__link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="services.html" class="btn btn--primary">View All Services <i class="fas fa-arrow-right"></i></a>
       </div>
     </div>
   </section>
 
-  <!-- ============ WHY US ============ -->
-  <section class="why-us section" id="why-us">
+  <!-- WHY CHOOSE US -->
+  <section class="why section" id="why-us">
     <div class="container">
       <div class="section__header">
-        <span class="section__label">Why Choose Us</span>
-        <h2 class="section__title">The Hentina Advantage</h2>
-        <p class="section__sub">Five reasons businesses across Ghana trust us with their cargo.</p>
+        <span class="section__label section__label--gold">Why Choose Us</span>
+        <h2 class="section__title section__title--light">The Hentina Advantage</h2>
+        <p class="section__sub section__sub--light">Five pillars that make us Ghana's most trusted logistics and maritime partner.</p>
       </div>
-      <div class="why-us__grid">
-        <div class="why-card">
-          <div class="why-card__num">01</div>
-          <div class="why-card__icon">🛡</div>
-          <h3>Reliable Service</h3>
-          <p>Trusted by clients for consistent, on-time delivery. Our track record speaks for itself.</p>
+      <div class="why__grid">
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-certificate"></i></div>
+          <h3>Certified &amp; Licensed</h3>
+          <p>Fully accredited by ACHAG, Petroleum Commission, GPHA, EPA, and PPA â€” operating legally and compliantly at all ports.</p>
         </div>
-        <div class="why-card">
-          <div class="why-card__num">02</div>
-          <div class="why-card__icon">⚡</div>
-          <h3>Fast Processing</h3>
-          <p>Quick turnaround on shipments — we minimize transit time so your business keeps moving.</p>
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-layer-group"></i></div>
+          <h3>End-to-End Solutions</h3>
+          <p>From documentation and customs clearance to final delivery â€” we manage your entire logistics chain so you don't have to.</p>
         </div>
-        <div class="why-card">
-          <div class="why-card__num">03</div>
-          <div class="why-card__icon">🤝</div>
-          <h3>Customer-Centered</h3>
-          <p>Your satisfaction is our priority. We go the extra mile to exceed your expectations.</p>
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-globe"></i></div>
+          <h3>Global Partnerships</h3>
+          <p>Strategic partnerships with international shipping lines, freight agents, and logistics providers across the globe.</p>
         </div>
-        <div class="why-card">
-          <div class="why-card__num">04</div>
-          <div class="why-card__icon">🎓</div>
-          <h3>Experienced Team</h3>
-          <p>Skilled logistics professionals with deep expertise in freight and supply chain management.</p>
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-bolt"></i></div>
+          <h3>Reliable &amp; Fast</h3>
+          <p>Swift customs processing, minimal delays, and efficient port operations â€” your time is valuable and we protect it.</p>
         </div>
-        <div class="why-card">
-          <div class="why-card__num">05</div>
-          <div class="why-card__icon">💬</div>
-          <h3>Transparent Communication</h3>
-          <p>Stay informed every step of the way — no surprises, no guesswork.</p>
-        </div>
-        <div class="why-card why-card--testimonial">
-          <div class="why-card__quote">"</div>
-          <p>"Excellent customer service. They treat clients with utmost priority to ensure quick delivery."</p>
-          <span>— Verified Client</span>
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-handshake"></i></div>
+          <h3>Customer-Focused</h3>
+          <p>Dedicated account management, transparent communication, and a commitment to exceeding client expectations every time.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ HOW IT WORKS ============ -->
-  <section class="how section section--dark" id="how-it-works">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__label section__label--light">The Process</span>
-        <h2 class="section__title section__title--light">How It Works</h2>
-        <p class="section__sub section__sub--light">Simple steps. Seamless delivery.</p>
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="container stats-bar__grid">
+      <div class="stat-item reveal">
+        <strong>16+</strong>
+        <span>Years in Operation</span>
       </div>
-      <div class="how__steps">
-        <div class="how__step">
-          <div class="how__step-num">1</div>
-          <div class="how__step-line"></div>
-          <div class="how__step-body">
-            <h3>Request a Quote</h3>
-            <p>Tell us about your shipment — size, origin, destination, and timeline.</p>
-          </div>
-        </div>
-        <div class="how__step">
-          <div class="how__step-num">2</div>
-          <div class="how__step-line"></div>
-          <div class="how__step-body">
-            <h3>We Handle Logistics</h3>
-            <p>From documentation and customs clearance to transport arrangements — we take care of it all.</p>
-          </div>
-        </div>
-        <div class="how__step">
-          <div class="how__step-num">3</div>
-          <div class="how__step-line"></div>
-          <div class="how__step-body">
-            <h3>Track Your Shipment</h3>
-            <p>Stay updated in real-time. Our team keeps you informed at every stage of transit.</p>
-          </div>
-        </div>
-        <div class="how__step">
-          <div class="how__step-num">4</div>
-          <div class="how__step-line how__step-line--last"></div>
-          <div class="how__step-body">
-            <h3>Safe Delivery</h3>
-            <p>Your goods arrive safely and on schedule — guaranteed.</p>
-          </div>
-        </div>
+      <div class="stat-item reveal">
+        <strong>3</strong>
+        <span>Ports &amp; Airports Licensed</span>
+      </div>
+      <div class="stat-item reveal">
+        <strong>7</strong>
+        <span>Certifications &amp; Accreditations</span>
+      </div>
+      <div class="stat-item reveal">
+        <strong>100%</strong>
+        <span>Compliance Rate</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-section__inner">
+      <span class="section__label section__label--light" style="display:block; text-align:center; margin-bottom:.75rem;">Ready to Ship?</span>
+      <h2>Let's Move Your Business Forward</h2>
+      <p>Whether you're importing, exporting, or managing a complex maritime operation â€” Hentina Limited has the expertise to deliver.</p>
+      <div class="cta-section__btns">
+        <a href="contact.html" class="btn btn--primary">Get a Free Consultation <i class="fas fa-arrow-right"></i></a>
+        <a href="services.html" class="btn btn--outline">Explore Our Services</a>
       </div>
     </div>
   </section>
 
-  <!-- ============ GALLERY ============ -->
-  <section class="gallery section" id="gallery">
-    <div class="container">
-      <div class="section__header">
-        <span class="section__label">Our Operations</span>
-        <h2 class="section__title">See Us in Action</h2>
-        <p class="section__sub">Real shipments. Real results. A glimpse into how we move cargo across Ghana and beyond.</p>
-      </div>
-      <div class="gallery__grid">
-        <div class="gallery__item gallery__item--large">
-          <img src="474887926_122182123376272405_2383130755865134636_n.jpg" alt="Freight operations at port" loading="lazy" />
-          <div class="gallery__overlay">
-            <span>Port Operations — Accra</span>
-          </div>
-        </div>
-        <div class="gallery__item">
-          <img src="474623853_122182123172272405_3076193740740535037_n.jpg" alt="Cargo container handling" loading="lazy" />
-          <div class="gallery__overlay">
-            <span>Cargo Container Handling</span>
-          </div>
-        </div>
-        <div class="gallery__item gallery__item--accent">
-          <div class="gallery__stat-card">
-            <strong>500+</strong>
-            <span>Shipments Delivered</span>
-          </div>
-        </div>
-        <div class="gallery__item gallery__item--quote">
-          <blockquote>"Reliable."<cite>— Verified Client</cite></blockquote>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CTA ============ -->
-  <section class="cta section" id="contact">
-    <div class="cta__bg-overlay"></div>
-    <div class="container cta__inner">
-      <div class="cta__text">
-        <span class="section__label section__label--light">Ready to Ship?</span>
-        <h2 class="cta__title">Partner With Hentina Limited Today</h2>
-        <p>Reliable logistics solutions for businesses of all sizes — from single shipments to complex supply chains.</p>
-        <div class="cta__contact-info">
-          <div class="cta__contact-item">
-            <span class="cta__icon">📍</span>
-            <span>Ogbodjo, Accra, Ghana</span>
-          </div>
-          <div class="cta__contact-item">
-            <span class="cta__icon">📞</span>
-            <a href="tel:0208116899">020 811 6899</a>
-          </div>
-          <div class="cta__contact-item">
-            <span class="cta__icon">🌐</span>
-            <span>hentinalimited.com</span>
-          </div>
-          <div class="cta__contact-item">
-            <span class="cta__icon">🕒</span>
-            <span>Open · Closes 6:30 PM</span>
-          </div>
-        </div>
-      </div>
-      <div class="cta__form-wrap">
-        <form class="cta__form" id="quoteForm">
-          <h3>Request a Quote</h3>
-          <div class="form__group">
-            <input type="text" placeholder="Your Full Name" required />
-          </div>
-          <div class="form__group">
-            <input type="email" placeholder="Email Address" required />
-          </div>
-          <div class="form__group">
-            <input type="tel" placeholder="Phone Number" />
-          </div>
-          <div class="form__group">
-            <select>
-              <option value="" disabled selected>Select Service</option>
-              <option>Air Freight</option>
-              <option>Sea Freight</option>
-              <option>Freight Forwarding</option>
-              <option>Clearing &amp; Forwarding</option>
-              <option>Import &amp; Export</option>
-              <option>Road Transport</option>
-              <option>Door-to-Door Delivery</option>
-              <option>Customs Brokerage</option>
-            </select>
-          </div>
-          <div class="form__group">
-            <textarea placeholder="Tell us about your shipment…" rows="3"></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--full">Send Request →</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FOOTER ============ -->
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
         <img src="Logo.png" alt="Hentina Limited" class="footer__logo" />
-        <p>Reliable freight forwarding and logistics solutions from the heart of Ghana.</p>
+        <p>A registered Ghanaian logistics and maritime company providing integrated freight, ship agency, and supply chain solutions since 2008.</p>
+        <div class="footer__socials">
+          <a href="https://www.facebook.com/hentinalimited" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/hentinalimited" class="footer__social" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@hentinalimited" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/233202780116" class="footer__social" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+        </div>
       </div>
-      <div class="footer__links">
+      <div class="footer__col">
         <h4>Quick Links</h4>
-        <a href="#about">About Us</a>
-        <a href="#services">Services</a>
-        <a href="#why-us">Why Choose Us</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
       </div>
-      <div class="footer__services">
-        <h4>Services</h4>
-        <a href="#services">Air Freight</a>
-        <a href="#services">Sea Freight</a>
-        <a href="#services">Road Transport</a>
-        <a href="#services">Customs Brokerage</a>
-        <a href="#services">Door-to-Door Delivery</a>
+      <div class="footer__col">
+        <h4>Our Services</h4>
+        <a href="services.html#clearing">Clearing &amp; Forwarding</a>
+        <a href="services.html#ship-agency">Ship Agency</a>
+        <a href="services.html#ship-agency">Crew Manning</a>
+        <a href="services.html#logistics">Haulage &amp; Transport</a>
+        <a href="services.html#cocoa">Cocoa Logistics</a>
+        <a href="services.html#fumigation">Fumigation</a>
       </div>
-      <div class="footer__contact">
-        <h4>Contact</h4>
-        <p>📍 Ogbodjo, Accra, Ghana</p>
-        <p>📞 <a href="tel:0208116899">020 811 6899</a></p>
-        <p>🌐 hentinalimited.com</p>
+      <div class="footer__col">
+        <h4>Contact Us</h4>
+        <div class="footer__col-contact">
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>No. 5 Boundary Road, Ogbojo, Accra, Ghana</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+233302542242">+233 302 542242</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+233202780116">+233 202 780116</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:hentinalimited8@gmail.com">hentinalimited8@gmail.com</a>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="footer__bottom">
-      <p>© 2025 Hentina Limited. All rights reserved.</p>
+    <div class="container footer__bottom">
+      <span>&copy; 2025 Hentina Limited. All rights reserved.</span>
+      <span>Licensed &amp; Certified Freight Forwarder &mdash; Accra, Ghana</span>
     </div>
   </footer>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/233202780116" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
 
   <script src="script.js"></script>
 </body>

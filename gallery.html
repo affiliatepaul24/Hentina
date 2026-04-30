@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="View the Hentina Limited operations gallery â€” port activities, cargo handling, haulage, warehousing, and maritime operations in Ghana." />
+  <title>Gallery | Hentina Limited â€“ Freight Forwarding & Maritime Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Lightbox */
+    .lightbox { display:none; position:fixed; inset:0; background:rgba(5,15,30,.95); z-index:2000; align-items:center; justify-content:center; padding:2rem; }
+    .lightbox.open { display:flex; }
+    .lightbox__img { max-width:90vw; max-height:85vh; border-radius:8px; object-fit:contain; }
+    .lightbox__close { position:absolute; top:1.5rem; right:1.5rem; background:rgba(255,255,255,.12); border:none; color:#fff; font-size:1.5rem; width:44px; height:44px; border-radius:50%; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:.2s; }
+    .lightbox__close:hover { background:rgba(255,255,255,.25); }
+    .lightbox__caption { position:absolute; bottom:1.5rem; left:50%; transform:translateX(-50%); background:rgba(44,18,0,.85); color:#fff; font-size:.9rem; padding:.6rem 1.5rem; border-radius:50px; white-space:nowrap; }
+    /* gallery stat band */
+    .gallery-stat-band { background:var(--brown); padding:2.5rem 0; }
+    .gallery-stat-band__grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem; text-align:center; }
+    .gallery-stat-band .stat-item strong { font-size:2rem; }
+    @media(max-width:600px){ .gallery-stat-band__grid{ grid-template-columns:repeat(2,1fr); } }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="Logo.png" alt="Hentina Limited" class="nav__logo-img" />
+        <span class="nav__logo-text">Hentina <em>Limited</em></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__socials">
+        <a href="https://www.facebook.com/hentinalimited" class="nav__social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/hentinalimited" class="nav__social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@hentinalimited" class="nav__social-icon" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <a href="contact.html" class="btn btn--nav">Get a Quote</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <div class="page-hero__breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span style="color:rgba(255,255,255,.7)">Gallery</span>
+      </div>
+      <h1>Operations Gallery</h1>
+      <p>A visual look at Hentina Limited's operations â€” from port activities and cargo handling to haulage, warehousing, and maritime services.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section section">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">See Us in Action</span>
+        <h2 class="section__title">Our Operations</h2>
+        <p class="section__sub">Real operations. Real results. A glimpse into how Hentina Limited moves cargo across Ghana and beyond.</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="port">Port Operations</button>
+        <button class="filter-btn" data-filter="cargo">Cargo Handling</button>
+        <button class="filter-btn" data-filter="haulage">Haulage</button>
+        <button class="filter-btn" data-filter="maritime">Maritime</button>
+        <button class="filter-btn" data-filter="warehouse">Warehousing</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+
+        <div class="gallery-item reveal" data-category="port" data-caption="Port operations at Tema Port, Accra">
+          <img src="474887926_122182123376272405_2383130755865134636_n.jpg" alt="Port operations Tema" loading="lazy" />
+          <div class="gallery-item__overlay"><span><i class="fas fa-expand"></i> Port Operations â€” Tema</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cargo" data-caption="Container cargo handling operations">
+          <img src="474623853_122182123172272405_3076193740740535037_n.jpg" alt="Container cargo handling" loading="lazy" />
+          <div class="gallery-item__overlay"><span><i class="fas fa-expand"></i> Cargo Container Handling</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="warehouse" data-caption="Warehouse and freight forwarding operations">
+          <img src="global-freight-forwarding-easy-china-warehouse.jpg" alt="Freight forwarding warehouse" loading="lazy" />
+          <div class="gallery-item__overlay"><span><i class="fas fa-expand"></i> Warehouse &amp; Freight Operations</span></div>
+        </div>
+
+        <!-- Styled placeholder cards for visual variety -->
+        <div class="gallery-item reveal" data-category="maritime" data-caption="Ship agency and vessel management">
+          <div class="gallery-placeholder" style="background:linear-gradient(135deg,#2C1200,#7A3A00);">
+            <i class="fas fa-ship"></i>
+            <span>Ship Agency &amp; Vessel Management</span>
+          </div>
+          <div class="gallery-item__overlay"><span><i class="fas fa-ship"></i> Ship Agency Services</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="haulage" data-caption="Haulage and road transportation across Ghana">
+          <div class="gallery-placeholder" style="background:linear-gradient(135deg,#4A2000,#F07800);">
+            <i class="fas fa-truck-moving"></i>
+            <span>Haulage &amp; Road Transport</span>
+          </div>
+          <div class="gallery-item__overlay"><span><i class="fas fa-truck"></i> Haulage Operations</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="port" data-caption="Container yard management at Takoradi Port">
+          <div class="gallery-placeholder" style="background:linear-gradient(135deg,#2C1200,#F07800);">
+            <i class="fas fa-boxes-stacked"></i>
+            <span>Container Yard â€” Takoradi Port</span>
+          </div>
+          <div class="gallery-item__overlay"><span><i class="fas fa-boxes-stacked"></i> Container Yard Operations</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cargo" data-caption="Heavy cargo and project cargo handling">
+          <div class="gallery-placeholder" style="background:linear-gradient(135deg,#2C1200,#4A2000);">
+            <i class="fas fa-industry"></i>
+            <span>Heavy &amp; Project Cargo</span>
+          </div>
+          <div class="gallery-item__overlay"><span><i class="fas fa-industry"></i> Heavy Cargo Handling</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="maritime" data-caption="Offshore support and bunkering operations">
+          <div class="gallery-placeholder" style="background:linear-gradient(135deg,#7A3A00,#FF9A30);">
+            <i class="fas fa-oil-well"></i>
+            <span>Offshore Support Operations</span>
+          </div>
+          <div class="gallery-item__overlay"><span><i class="fas fa-oil-well"></i> Offshore Support</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="warehouse" data-caption="Warehousing and inventory management services">
+          <div class="gallery-placeholder" style="background:linear-gradient(135deg,#4A2000,#7A3A00);">
+            <i class="fas fa-warehouse"></i>
+            <span>Warehousing &amp; Inventory</span>
+          </div>
+          <div class="gallery-item__overlay"><span><i class="fas fa-warehouse"></i> Warehouse Services</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STAT BAND -->
+  <div class="gallery-stat-band">
+    <div class="container gallery-stat-band__grid">
+      <div class="stat-item">
+        <strong>500+</strong>
+        <span>Shipments Handled</span>
+      </div>
+      <div class="stat-item">
+        <strong>3</strong>
+        <span>Licensed Ports</span>
+      </div>
+      <div class="stat-item">
+        <strong>16+</strong>
+        <span>Years Operating</span>
+      </div>
+      <div class="stat-item">
+        <strong>100%</strong>
+        <span>Compliance Rate</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-section__inner">
+      <span class="section__label section__label--light" style="display:block; text-align:center; margin-bottom:.75rem;">Ready to Work Together?</span>
+      <h2>Let's Handle Your Next Shipment</h2>
+      <p>Whether it's a single container or a complex multi-modal operation, Hentina Limited has the expertise to deliver. Contact us for a free quote.</p>
+      <div class="cta-section__btns">
+        <a href="contact.html" class="btn btn--primary">Get a Free Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="projects.html" class="btn btn--outline">View Our Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="Logo.png" alt="Hentina Limited" class="footer__logo" />
+        <p>A registered Ghanaian logistics and maritime company providing integrated freight, ship agency, and supply chain solutions since 2008.</p>
+        <div class="footer__socials">
+          <a href="https://www.facebook.com/hentinalimited" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/hentinalimited" class="footer__social" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@hentinalimited" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/233202780116" class="footer__social" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Our Services</h4>
+        <a href="services.html#clearing">Clearing &amp; Forwarding</a>
+        <a href="services.html#ship-agency">Ship Agency</a>
+        <a href="services.html#ship-agency">Crew Manning</a>
+        <a href="services.html#logistics">Haulage &amp; Transport</a>
+        <a href="services.html#cocoa">Cocoa Logistics</a>
+        <a href="services.html#fumigation">Fumigation</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contact Us</h4>
+        <div class="footer__col-contact">
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>No. 5 Boundary Road, Ogbojo, Accra, Ghana</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+233302542242">+233 302 542242</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+233202780116">+233 202 780116</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:hentinalimited8@gmail.com">hentinalimited8@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; 2025 Hentina Limited. All rights reserved.</span>
+      <span>Licensed &amp; Certified Freight Forwarder &mdash; Accra, Ghana</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+    <div class="lightbox__caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/233202780116" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+  <script>
+    // Gallery filter
+    const filterBtns = document.querySelectorAll('.filter-btn[data-filter]');
+    const galleryItems = document.querySelectorAll('.gallery-item[data-category]');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        galleryItems.forEach(item => {
+          const match = filter === 'all' || item.dataset.category === filter;
+          item.style.opacity = match ? '1' : '0.25';
+          item.style.pointerEvents = match ? '' : 'none';
+          item.style.transform = match ? '' : 'scale(0.97)';
+        });
+      });
+    });
+
+    // Lightbox â€” only for items with real images
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.parentElement.style.cursor = 'zoom-in';
+      img.parentElement.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = img.parentElement.dataset.caption || img.alt;
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  </script>
+</body>
+</html>

@@ -2,51 +2,27 @@
 //  HENTINA LIMITED — script.js
 // ============================================================
 
-/* ---- Navbar scroll effect ---- */
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 60);
-}, { passive: true });
-
-/* ---- Mobile burger menu ---- */
+/* ---- Navbar: mobile burger ---- */
 const burger = document.getElementById('burger');
 const navLinks = document.getElementById('navLinks');
 
-burger.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-  const isOpen = navLinks.classList.contains('open');
-  burger.setAttribute('aria-expanded', isOpen);
-  document.body.style.overflow = isOpen ? 'hidden' : '';
-});
-
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    document.body.style.overflow = '';
+if (burger && navLinks) {
+  burger.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
   });
-});
 
-/* ---- Floating particle generator ---- */
-(function spawnParticles() {
-  const container = document.getElementById('particles');
-  if (!container) return;
-  const count = 18;
-  for (let i = 0; i < count; i++) {
-    const p = document.createElement('div');
-    p.className = 'particle';
-    const size = Math.random() * 10 + 4;
-    p.style.cssText = `
-      width: ${size}px;
-      height: ${size}px;
-      left: ${Math.random() * 100}%;
-      animation-duration: ${Math.random() * 18 + 12}s;
-      animation-delay: ${Math.random() * -20}s;
-    `;
-    container.appendChild(p);
-  }
-})();
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      document.body.style.overflow = '';
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
 
-/* ---- Scroll-reveal ---- */
+/* ---- Scroll-reveal (IntersectionObserver) ---- */
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry, i) => {
     if (entry.isIntersecting) {
@@ -54,45 +30,50 @@ const revealObserver = new IntersectionObserver((entries) => {
       revealObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
-document.querySelectorAll(
-  '.service-card, .why-card, .how__step, .about__text, .about__visual, .gallery__item, .cta__text, .cta__form-wrap'
-).forEach(el => {
-  el.classList.add('reveal');
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
   revealObserver.observe(el);
 });
 
-/* ---- Quote form ---- */
-document.getElementById('quoteForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const btn = e.target.querySelector('button[type="submit"]');
-  btn.textContent = '✓ Request Sent!';
-  btn.style.background = '#2C7A2C';
-  btn.disabled = true;
-  setTimeout(() => {
-    btn.textContent = 'Send Request →';
-    btn.style.background = '';
-    btn.disabled = false;
-    e.target.reset();
-  }, 4000);
+/* ---- Service tab filter buttons (services.html) ---- */
+document.querySelectorAll('.filter-btn:not([data-filter])').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn:not([data-filter])').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  });
 });
 
-/* ---- Active nav link on scroll ---- */
-const sections = document.querySelectorAll('section[id]');
-const navAnchors = document.querySelectorAll('.nav__links a');
+/* ---- Animated counters (stats) ---- */
+function animateCounter(el, target, duration) {
+  let start = 0;
+  const isDecimal = String(target).includes('.');
+  const step = target / (duration / 16);
+  const timer = setInterval(() => {
+    start += step;
+    if (start >= target) {
+      start = target;
+      clearInterval(timer);
+    }
+    el.textContent = isDecimal ? start.toFixed(0) + '%' : Math.floor(start) + (el.dataset.suffix || '');
+  }, 16);
+}
 
-const sectionObserver = new IntersectionObserver((entries) => {
+const counterObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      const id = entry.target.id;
-      navAnchors.forEach(a => {
-        a.style.color = a.getAttribute('href') === `#${id}`
-          ? 'var(--amber-light)'
-          : '';
-      });
+      const el = entry.target.querySelector('strong');
+      if (!el) return;
+      const raw = el.textContent.trim();
+      const num = parseFloat(raw.replace(/[^0-9.]/g, ''));
+      const suffix = raw.replace(/[0-9.]/g, '');
+      if (!isNaN(num)) {
+        el.dataset.suffix = suffix;
+        animateCounter(el, num, 1200);
+      }
+      counterObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.4 });
+}, { threshold: 0.5 });
 
-sections.forEach(s => sectionObserver.observe(s));
+document.querySelectorAll('.stat-item').forEach(el => counterObserver.observe(el));
